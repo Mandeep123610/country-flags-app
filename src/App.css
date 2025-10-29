@@ -1,0 +1,148 @@
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 30px;
+  justify-items: center;
+  align-items: start;
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto; 
+  background-color: #fff;
+  padding: 20px;
+}
+
+
+
+
+.flag-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+.country-name {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.learn-more {
+  background: white;
+  color: black;
+  border: 1px solid black;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.learn-more:hover {
+  background: black;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .results-grid {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+@media (max-width: 600px) {
+  .results-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+
+/* ===============================
+   MODAL POPUP STYLES
+   =============================== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: #fff;
+  color: #111;
+  width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.modal-flag {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.official-name {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.country-card {
+  background: #fff;
+  width: 320px;
+  text-align: center;
+  overflow: hidden;
+  border: none; 
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.country-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px 15px;
+}
+
+.country-name {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.learn-more {
+  background: #fff;
+  border: 1px solid #000;
+  border-radius: 3px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.learn-more:hover {
+  background: #f0f0f0;
+}
